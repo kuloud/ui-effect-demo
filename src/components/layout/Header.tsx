@@ -34,7 +34,7 @@ export default function Header() {
           </a>
         </div>
         <div>
-          <Button>JOIN THE WAITLIST</Button>
+          <Button className="text-lg">JOIN THE WAITLIST</Button>
         </div>
       </div>
     </nav>
