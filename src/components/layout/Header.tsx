@@ -11,7 +11,7 @@ export default function Header() {
           <span className="text-primary">.</span>
           <span>ai</span>
         </p>
-        <div className="flex flex-row items-center gap-4">
+        <div className="flex flex-row items-center gap-8 text-sm">
           <a
             href="#"
             className="opacity-50 transition-opacity hover:opacity-100"

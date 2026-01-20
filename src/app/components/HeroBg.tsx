@@ -6,16 +6,16 @@ const COMMON_RAYS_PROPS: LightRaysProps = {
   raysOrigin: "top-right",
   raysColor: "#ff9500",
   raysSpeed: 0.5,
-  lightSpread: 2,
-  rayLength: 1.5,
+  lightSpread: 15,
+  rayLength: 10,
   pulsating: false,
-  fadeDistance: 4,
-  saturation: 0.5,
+  fadeDistance: 1.5,
+  saturation: 0.2,
   followMouse: true,
   mouseInfluence: 0.05,
   noiseAmount: 0.0,
   distortion: 0,
-  brightnessBase: 1.8,
+  brightnessBase: 4,
 };
 
 function HeroBg() {

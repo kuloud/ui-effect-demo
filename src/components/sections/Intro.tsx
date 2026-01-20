@@ -31,9 +31,9 @@ export default function Intro() {
                 <DecryptedText text={"WASM protocol"} />
               </div>
             </div>
-            <div className="relative p-4 flex flex-col items-center">
+            <div className="relative flex h-90 flex-col items-center justify-start p-4">
               <div
-                className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-17"
+                className="absolute inset-0 bg-repeat opacity-17"
                 style={{
                   backgroundImage: `url(${Pattern})`,
                 }}
@@ -48,9 +48,9 @@ export default function Intro() {
                 <DecryptedText text={"P2P inference engine"} />
               </div>
             </div>
-            <div className="relative p-4 flex flex-col items-center">
+            <div className="relative flex h-90 flex-col items-center justify-start p-4">
               <div
-                className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-17"
+                className="absolute inset-0 bg-repeat opacity-17"
                 style={{
                   backgroundImage: `url(${Pattern})`,
                 }}
