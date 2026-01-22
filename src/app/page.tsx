@@ -14,7 +14,7 @@ export default function HomePage() {
       <div className="absolute top-0 right-0 left-0 -z-10">
         <HeroBg />
       </div>
-      <div className="mx-auto flex max-w-360 flex-col px-20">
+      <div className="mx-auto flex max-w-360 flex-col px-4 lg:px-20">
         <Hero />
         <div className="dashed-border-4-4 flex flex-col gap-y-10">
           <Blackboard />

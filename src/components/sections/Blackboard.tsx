@@ -8,7 +8,7 @@ export default function Blackboard() {
     <section className="w-full">
       <CornersPlus>
         <div
-          className="w-full bg-cover bg-center bg-no-repeat p-10"
+          className="w-full bg-cover bg-center bg-no-repeat px-4 py-5 lg:p-10"
           style={{ backgroundImage: `url(${bento})` }}
         >
           <div className="bg-[#121212]">
@@ -17,7 +17,7 @@ export default function Blackboard() {
               <Ellipse className="size-3 bg-[#FAEF4A]" />
               <Ellipse className="size-3 bg-[#77F38A]" />
             </div>
-            <div className="px-20 py-5">
+            <div className="px-4 py-5 lg:px-20">
               <p
                 // animationDuration={1}
                 // ease="back.inOut(2)"

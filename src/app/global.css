@@ -100,7 +100,7 @@
   }
 
   body {
-    @apply font-mono bg-background text-foreground;
+    @apply bg-background text-foreground font-mono;
   }
   html {
     font-family: font-mono;
@@ -134,10 +134,23 @@
     font-family: var(--font-pixel);
     font-weight: 700;
     font-style: Bold;
-    font-size: 24px;
+    font-size: 14px;
     leading-trim: NONE;
     line-height: 160%;
     letter-spacing: 0%;
     text-transform: uppercase;
+  }
+
+  @media (min-width: 1024px) {
+    .brumes-button-text {
+      font-family: var(--font-pixel);
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 24px;
+      leading-trim: NONE;
+      line-height: 160%;
+      letter-spacing: 0%;
+      text-transform: uppercase;
+    }
   }
 }

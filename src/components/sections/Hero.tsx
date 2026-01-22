@@ -6,8 +6,8 @@ import { Badge } from "@/components/ui/badge";
 export default function Hero() {
   return (
     <section className="w-full">
-      <div className="flex h-160 flex-col items-center justify-center gap-13.5 pt-16.5">
-        <div className="flex w-full flex-col px-6">
+      <div className="flex h-120 flex-col items-center justify-center gap-13.5 pt-16.5 lg:h-160">
+        <div className="flex w-full flex-col gap-4.5 px-0 lg:px-6">
           <Badge variant="outline">
             <div className="flex size-4 items-center justify-center">
               <Ellipse className="size-1.5 bg-[#FF821E]" />
@@ -26,7 +26,7 @@ export default function Hero() {
           </p>
         </div>
 
-        <div className="flex w-full flex-col justify-start px-6">
+        <div className="flex w-full flex-col justify-start px-0 lg:px-6">
           <Button variant="default">Join the waitlist</Button>
         </div>
       </div>
